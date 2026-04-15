@@ -1,0 +1,7 @@
+=== Task 3: Decision Tree Depth Comparison ===
+Depth | Train Accuracy | Test Accuracy
+1     | 0.8825        | 0.8400
+5     | 0.9537        | 0.8550
+20     | 1.0000        | 0.8400
+
+

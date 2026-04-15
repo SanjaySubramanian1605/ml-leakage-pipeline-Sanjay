@@ -1,0 +1,5 @@
+=== Task 1: Data Leakage Example ===
+Train Accuracy: 0.87
+Test Accuracy: 0.83
+
+Issue: Data leakage occurred because scaling was done before splitting.
